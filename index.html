@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Light Dark</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 2 2'><path d='M0 0h2v2H0z' fill='white'/><path d='M1 0h1v2H1z'/></svg>" />
+    <meta name="description" content="A black and white platformer. Reach the door. If there is no way through, change colour." />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Light Dark" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <script type="module" crossorigin src="./assets/index-C66kqi0r.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-T3I53FOu.css">
+  </head>
+  <body>
+    <header id="hud">
+      <span id="hud-level"></span>
+      <span id="hud-time"></span>
+      <span id="hud-deaths"></span>
+      <button id="restart" type="button">Restart</button>
+      <button id="menu" type="button">Menu</button>
+    </header>
+
+    <main id="stage">
+      <canvas id="game" role="img" aria-label="Game level"></canvas>
+      <section id="panel" hidden></section>
+    </main>
+
+    <p id="tip" aria-live="polite"></p>
+
+    <div id="touch">
+      <div id="pad" aria-label="Move"><span>&#9664;&#xFE0E;</span><span>&#9654;&#xFE0E;</span></div>
+      <button id="t-switch" type="button">Switch</button>
+      <button id="t-jump" type="button">Jump</button>
+    </div>
+
+    <!-- Upright phones see only this. -->
+    <div id="turn" role="status">
+      <span class="phone" aria-hidden="true"></span>
+      <p>Turn your phone sideways to play</p>
+    </div>
+
+  </body>
+</html>
