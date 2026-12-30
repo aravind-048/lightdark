@@ -1,8 +1,8 @@
 // Keeps a copy of the whole game on the device, so it opens instantly and works offline.
 // The build fills in the two constants. A new build gets a new version, is downloaded in
 // the background, and takes over at the menu the next time the game is opened, never in mid-level.
-const VERSION = '6bc4f8212e4d';
-const FILES = ["apple-touch-icon.png","assets/index-C66kqi0r.js","assets/index-T3I53FOu.css","icon-192.png","icon-512.png","./","manifest.webmanifest"];
+const VERSION = '50bcbd406c87';
+const FILES = ["apple-touch-icon.png","assets/index-BaSjpd14.js","assets/index-Cmoq5sBS.css","icon-192.png","icon-512.png","./","manifest.webmanifest"];
 const PREFIX = 'lightdark-';
 const CACHE = PREFIX + VERSION;
 
